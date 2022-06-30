@@ -1,4 +1,4 @@
-## Welcome to the EasyUtil Wiki!    
+## Wiki:EasyUtil_Wiki    
 
 ### What is EasyUtil Wiki?      
 EasyUtil Wiki is a place where you can find files, information, and documentation for EasyUtil. If you have suggestions for the wiki, start an issue. If you want to create wiki pages, let us know through Discussions.

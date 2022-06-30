@@ -1,4 +1,4 @@
-## Wiki:EasyUtil_Wiki    
+## Wiki:Home    
 
 ### Topics    
 1. What is EasyUtil Wiki?     
